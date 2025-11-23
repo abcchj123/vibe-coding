@@ -1,0 +1,29 @@
+print("Hello VS Code")
+
+lst = [1,2,3,4,5]
+for i in lst :
+    print(i)
+    
+x = 5
+y = 3.14
+strA = "파이썬은 강력해"
+print(dir())
+
+lst = [10,20,30]
+print(len(lst))
+
+for item in lst:
+    print(item)
+    
+tup = (10,20,30)
+print(tup[0])
+
+colors = {'red':1,'green':2,'blue':3}
+print(colors['red'])
+colors["pink"] = 4
+print(colors)
+del colors["green"]
+print(colors)
+
+for item in colors.items():
+    print(item)

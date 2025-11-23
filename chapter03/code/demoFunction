@@ -1,0 +1,5 @@
+def times(a,b):
+    return a *b 
+
+result = times(3,4)
+print(result)
